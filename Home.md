@@ -631,3 +631,6 @@ This is something I have found in practice is made easy by the above approach. E
   * https://blog.alexellis.io/golang-writing-unit-tests/
 * Go on Wikipedia
   * https://en.wikipedia.org/wiki/Go_(programming_language)
+* Go-perfbook
+  * https://github.com/dgryski/go-perfbook
+  * This document outlines best practices for writing high-performance Go code.
